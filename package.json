@@ -1,0 +1,7 @@
+{
+  "name": "phase-0-pac-3-intro-to-functions",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo 'No tests required' && exit 0"
+  }
+}
